@@ -13,8 +13,9 @@ header {
   background-color: #fef7e2;
   align-items: center;
   min-height: 160px;
-  justify-content: space-between;
+  justify-content: center;
   display: flex;
+  gap: 5px;
 }
 
 header div {
@@ -26,6 +27,12 @@ header div {
 .shop {
   width: 180px;
   height: 100px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+#shop {
+  font-size: 2rem;
 }
 
 header p {
@@ -33,4 +40,8 @@ header p {
   font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
   font-weight: bold;
   font-size: 20px;
+}
+
+header div img {
+  width: 60px;
 }
