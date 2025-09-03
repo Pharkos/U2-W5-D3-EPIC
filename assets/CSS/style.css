@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+}
+
+.box {
+  width: 140px;
+  height: 70px;
+  border-radius: 40%;
+  background-color: #ffdf7f;
+}
+
+header {
+  background-color: #fef7e2;
+  align-items: center;
+  min-height: 160px;
+  justify-content: space-between;
+  display: flex;
+}
+
+header div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.shop {
+  width: 180px;
+  height: 100px;
+}
+
+header p {
+  color: #752305;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: bold;
+  font-size: 20px;
+}
