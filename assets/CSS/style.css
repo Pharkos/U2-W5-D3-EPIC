@@ -50,19 +50,29 @@ h1 {
   color: #752305;
   font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
   font-size: 4rem;
+  text-align: center;
 }
 
 .cards-container {
-  width: 100%;
+  gap: 40px;
+  width: 105%;
   display: flex;
   background-color: white;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .cards {
-  margin: 20px 35px;
-  width: 314px;
+  width: 40%;
   height: 290px;
   background-color: #fef7e2;
   border-radius: 50px;
+}
+
+.shoppingCard {
+  border-radius: 30%;
+}
+
+.pricePart {
+  display: flex;
 }
